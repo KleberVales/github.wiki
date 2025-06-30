@@ -1,0 +1,10 @@
+  * Repositório 
+  * ADM
+  * Maintain
+  * Write
+  * Triage
+  * Reade
+  * Organizaçao
+  * Proprietario
+  * Membro
+  * Time
