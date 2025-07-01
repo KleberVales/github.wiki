@@ -29,6 +29,25 @@ git add -p                  # adiciona interativamente partes específicas de ar
 
 ```
  #### git commit
+* git commit é como tirar uma foto oficial do seu projeto naquele momento — ele registra as mudanças que você preparou com git add e salva no histórico do repositório.
+* Cria um ponto de restauração com as alterações que estão na staging area.
+* Associa essas mudanças a uma mensagem descritiva, que ajuda você (e outros) a entender o que foi feito.
+* Gera um hash único (como uma digital) para identificar esse commit.
+
+##### 🛠️ Como usar:
+```bash
+git commit -m "Mensagem explicando o que foi alterado"
+```
+* Se quiser escrever uma mensagem mais longa, basta usar:
+```bash
+git commit
+```
+Isso abrirá seu editor de texto padrão para você escrever uma mensagem com título e descrição detalhada.
+
+* Se quiser pular o git add para arquivos já rastreados, use:
+```bash
+git commit -a -m "Mensagem"
+```
  #### git log
  #### git branch
  #### git checkout
