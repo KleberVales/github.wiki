@@ -65,6 +65,14 @@ git commit -a -m "Mensagem"
 * git log --graph --oneline --decorate --all
 
  #### git branch
+* git branch é o que você usa para criar, listar, renomear ou excluir ramificações (branches) no seu repositório Git — ou seja, diferentes linhas de desenvolvimento do seu projeto.
+
+ ##### Tipos de git branch mais usados
+* git branch	                # Lista todos os branches locais
+* git branch nome-do-branch	# Cria um novo branch
+* git branch -d nome-do-branch	# Deleta um branch local
+* git branch -m novo-nome	# Renomeia o branch atual
+
  #### git checkout
  #### git pull
  #### git push
