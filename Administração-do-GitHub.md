@@ -10,7 +10,7 @@
 
 ---
 
-## 🏢 Organização
+## 🏢 Conta de Organização
 
 ### 👥 Papéis
 
@@ -22,3 +22,6 @@
 - Agrupamentos de membros
 - Usados para gerenciar permissões em escala
 - Podem ser mencionados com `@nomedotime`
+
+## Conta Corporativa
+
