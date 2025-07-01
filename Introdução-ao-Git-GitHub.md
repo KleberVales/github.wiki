@@ -72,7 +72,7 @@ git commit -a -m "Mensagem"
 git branch	                # Lista todos os branches locais
 git branch nome-do-branch	# Cria um novo branch
 git branch -d nome-do-branch	# Deleta um branch local
-git branch -m novo-nome	# Renomeia o branch atual
+git branch -m novo-nome	        # Renomeia o branch atual
 ```
 
  #### git checkout
