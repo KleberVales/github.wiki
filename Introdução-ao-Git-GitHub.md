@@ -49,6 +49,21 @@ Isso abrirá seu editor de texto padrão para você escrever uma mensagem com t�
 git commit -a -m "Mensagem"
 ```
  #### git log
+* é como o diário de bordo do seu repositório Git — ele mostra todo o histórico de commits que foram feitos, com detalhes como autor, data e mensagem.
+
+##### 🔍 O que o git log exibe:
+* Hash (ID único) de cada commit
+* Nome e e-mail do autor
+* Data e hora do commit
+* Mensagem associada ao commit
+
+##### Tipos de git log
+* git log
+* git log --oneline
+* git log -p
+* git log nome-do-arquivo.txt
+* git log --graph --oneline --decorate --all
+
  #### git branch
  #### git checkout
  #### git pull
