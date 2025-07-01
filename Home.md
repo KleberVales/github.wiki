@@ -43,7 +43,7 @@ Organizar os estudos para:
 ## ✍️ Autor
 
 Kleber Vales  
-Expertise em Java | Spring Framework | DevOps & Cloud | Métodologias Ágeis | Git & GitHub |
+Desenvolvedor Java | Spring Framework | DevOps & Cloud | Métodologias Ágeis | Git & GitHub |
 
 ---
 
