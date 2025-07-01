@@ -1,20 +1,45 @@
  ### Principais comandos
-  ```bash
-     git init
-     git clone
-     git add
-     git commit
-     git log
-     git branch
-     git checkout
-     git pull
-     git push
-     git remote
-     git fetch
-     git reset
-     git rm
-     git dif
-  ```
+
+ #### git init
+* torna uma pasta comum em um repositório do git. 
+* Cria uma pasta oculta chamada .git no diretório atual.
+* Essa pasta armazena todo o histórico de versões, configurações e metadados do repositório.
+* A partir daí, você pode começar a usar comandos como git add, git commit, git push, etc.
+
+ #### git clone
+* o comando git clone é como tirar uma fotocópia completa de um repositório remoto (como no GitHub) e trazer para o seu computador — com todo o histórico, branches e arquivos.
+* Mantém o vínculo com o repositório original (chamado de origin).
+* Permite que você contribua, teste ou apenas explore o projeto.
+##### 🛠️ Como usar:
+```brash
+git clone https://github.com/usuario/repositorio.git
+```
+ #### git add
+ * o comando git add é como dizer ao Git: “Ei, quero incluir essas mudanças no próximo commit!”
+ * Move arquivos modificados ou novos para a staging area (área de preparação).
+ * Só os arquivos que estão nessa área serão incluídos no próximo git commit.
+ * Permite que você escolha quais alterações quer salvar no histórico — super útil pra organizar melhor seus commits.
+
+##### 🛠️ Exemplos práticos:
+```bash
+git add arquivo.txt         # adiciona um arquivo específico
+git add .                   # adiciona todas as mudanças no diretório atual
+git add pasta/              # adiciona todos os arquivos dentro de uma pasta
+git add -p                  # adiciona interativamente partes específicas de arquivos
+
+```
+ #### git commit
+ #### git log
+ #### git branch
+ #### git checkout
+ #### git pull
+ #### git push
+ #### git remote
+ #### git fetch
+ #### git reset
+ #### git rm
+ #### git dif
+  
 
 ### Autenticação
   * Token
