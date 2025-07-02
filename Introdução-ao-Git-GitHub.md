@@ -100,9 +100,11 @@ git switch --detach 123abc4   # Vai para um commit específico sem estar em uma 
 
 ```
 
-
-
 #### git pull
+* trazer todas as atualizações do repositório remoto e aplique aqui no meu projeto local!
+* Ele é, na verdade, uma combinação de dois comandos: git fetch → Baixa as atualizações do repositório remoto. git merge → Junta essas atualizações com a sua branch atual.
+
+
 #### git push
 #### git remote
 #### git fetch
