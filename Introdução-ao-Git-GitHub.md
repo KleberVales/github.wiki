@@ -110,7 +110,7 @@ git switch --detach 123abc4   # Vai para um commit específico sem estar em uma 
 #### git fetch
 #### git reset
 #### git rm
-#### git dif
+#### git diff
   
 
 ### Autenticação
