@@ -24,8 +24,13 @@ Organizar os estudos para:
 
 ## ✍️ Autor
 
-Kleber Vales  
-Desenvolvedor Java | Spring Framework | DevOps & Cloud | Métodologias Ágeis | Git & GitHub |
+**Kleber Vales**  
+
+*Back-end Software Engineer*  
+Java | Spring Framework | Cloud & DevOps | Git & GitHub | Scrum | JUnit 5 | Hibernate  
+
+Bacharelado em Ciência da Computação  
+MBA em Desenvolvimento de Software Web
 
 ---
 
