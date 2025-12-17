@@ -1,27 +1,26 @@
-## 👤 Conta Pessoal
+## 👤 Personal Account
 
-### 📁 Repositório – Permissões
+### 📁 Repository – Permissions
 
-- `Admin` – controle total (inclusive excluir o repositório)
-- `Maintain` – gerenciar sem permissões administrativas profundas
-- `Write` – escrever, commitar e fazer push
-- `Triage` – gerenciar issues e pull requests
-- `Read` – apenas leitura
+- `Admin` – full control (including deleting the repository)
+- `Maintain` – manage without deep administrative permissions
+- `Write` – write, commit, and push
+- `Triage` – manage issues and pull requests
+- `Read` – read-only
 
 ---
 
-## 🏢 Conta de Organização
+## 🏢 Organization Account
 
-### 👥 Papéis
+### 👥 Roles
 
-- **Proprietário (Owner)** – acesso total à organização, permissões e configurações
-- **Membro (Member)** – acesso limitado, participa de times e repositórios designados
+- **Owner** – full access to the organization, permissions, and settings
+- **Member** – limited access, participates in teams and designated repositories
 
-### 🧩 Times
+### 🧩 Teams
 
-- Agrupamentos de membros
-- Usados para gerenciar permissões em escala
-- Podem ser mencionados com `@nomedotime`
+- Groupings of members
+- Used to manage permissions at scale
+- Can be mentioned with `@teamname`
 
-## Conta Corporativa
-
+## Corporate Account
