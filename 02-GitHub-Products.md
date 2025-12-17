@@ -5,8 +5,7 @@
 * Conta corporativa
 
 ### 🛠️ Ferramentas e produtos principais
-* GitHub Project: é uma ferramenta poderosa para planejamento e acompanhamento de tarefas
-* GitHub Copilot: Assistente de codificação com IA que sugere código em tempo real.
+* GitHub Project; * GitHub Copilot
 * GitHub Codespaces: Ambiente de desenvolvimento completo na nuvem.
 * GitHub Actions: Automatize testes, builds e deploys com CI/CD integrado.
 * GitHub Pages: Hospedagem gratuita de sites estáticos direto do seu repositório.
