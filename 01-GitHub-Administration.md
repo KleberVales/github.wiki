@@ -1,6 +1,10 @@
-## 👤 Personal Account
+# Autenticação
 
-### 📁 Repository – Permissions
+# types of acount
+
+### 👤 Personal Account
+
+**📁 Repository – Permissions**
 
 - `Admin` – full control (including deleting the repository)
 - `Maintain` – manage without deep administrative permissions
@@ -10,17 +14,17 @@
 
 ---
 
-## 🏢 Organization Account
+### 🏢 Organization Account
 
-### 👥 Roles
+**👥 Roles**
 
 - **Owner** – full access to the organization, permissions, and settings
 - **Member** – limited access, participates in teams and designated repositories
 
-### 🧩 Teams
+**🧩 Teams**
 
 - Groupings of members
 - Used to manage permissions at scale
 - Can be mentioned with `@teamname`
 
-## Corporate Account
+### Corporate Account
