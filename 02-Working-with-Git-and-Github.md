@@ -128,5 +128,23 @@ git switch --detach 123abc4   # Vai para um commit específico sem estar em uma 
 
 # Collaborative work
 
+### Repositório
+
+### branch
+
+### pull request
+
+### tag
+
+### realese
+
+### gist
+
+### issue
+
+### wikis
+
+### pesquisas e referencias
+
 # Formatting with Markdown
 
