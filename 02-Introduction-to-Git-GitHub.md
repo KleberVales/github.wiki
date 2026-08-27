@@ -1,5 +1,3 @@
-# 1. Introduction to Git GitHub
-
 ## 1.1 What is Git?
 ## 1.2 What is GitHub?
 
